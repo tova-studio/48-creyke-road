@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-07T00:18:47.061Z",
+  "slug": "48creykeroad",
+  "name": "48 Creyke Road",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Real estate agents",
+    "niche": "real estate agents",
+    "group": "Professional services"
+  },
+  "contact": {
+    "email": "48creykeroad@gmail.com",
+    "address": "48 Creyke Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1156218820898287"
+  },
+  "about": {
+    "overview": "Brand-new 6-bedroom student flats directly opposite the University of Canterbury. 3 bathrooms, heat pump every bedroom, Homestar 6 rated. Available January 2027.",
+    "tagline": "Student Flats Directly Opposite UC — 48 Creyke Road, Ilam",
+    "services": [
+      "You Can't Get Closer to UC",
+      "48 Creyke Road, Ilam — Christchurch",
+      "5 Flats, All Identical.",
+      "Everything You Need. Nothing You Don't.",
+      "Architectural Plans",
+      "Interior Finishes"
+    ]
+  },
+  "before": {
+    "url": "http://www.48creykeroad.co.nz/",
+    "domain": "48creykeroad.co.nz",
+    "finalUrl": "http://www.48creykeroad.co.nz/",
+    "title": "Student Flats Opposite UC Christchurch | 48 Creyke Road Ilam",
+    "pages": 2,
+    "score": 36,
+    "assessedAt": "2026-12-06T11:54:32.806Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.48creykeroad.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/48-creyke-road/",
+    "repoUrl": "https://github.com/tova-studio/48-creyke-road",
+    "generator": "claude",
+    "accent": "#003b6f",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-07T00:18:47.061Z"
+  }
+}
